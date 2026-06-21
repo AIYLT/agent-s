@@ -16,6 +16,9 @@ toml
 black
 pytesseract
 
+# Hermes Agent harness (Nous Research) — self-improving agent CLI
+hermes-agent==0.17.0
+
 # Platform-specific dependencies
 pyobjc; platform_system == "Darwin"
 pywinauto; platform_system == "Windows"
